@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OpenMBA — World-Class Business Education, Open to Everyone</title>
+  <meta name="description" content="OpenMBA delivers a rigorous, peer-reviewed MBA curriculum built by top business educators — completely free and open source." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#" class="nav__logo">
+        <span class="nav__logo-icon">◈</span>
+        OpenMBA
+      </a>
+      <ul class="nav__links">
+        <li><a href="#curriculum">Curriculum</a></li>
+        <li><a href="#how-it-works">How It Works</a></li>
+        <li><a href="#outcomes">Outcomes</a></li>
+        <li><a href="#community">Community</a></li>
+      </ul>
+      <div class="nav__actions">
+        <a href="#" class="btn btn--ghost">Sign In</a>
+        <a href="#enroll" class="btn btn--primary">Enroll Free</a>
+      </div>
+      <button class="nav__burger" id="burger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="nav__mobile" id="mobile-menu">
+      <ul>
+        <li><a href="#curriculum">Curriculum</a></li>
+        <li><a href="#how-it-works">How It Works</a></li>
+        <li><a href="#outcomes">Outcomes</a></li>
+        <li><a href="#community">Community</a></li>
+        <li><a href="#enroll" class="btn btn--primary" style="display:inline-block;margin-top:1rem;">Enroll Free</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero__bg">
+      <div class="hero__orb hero__orb--1"></div>
+      <div class="hero__orb hero__orb--2"></div>
+      <div class="hero__grid"></div>
+    </div>
+    <div class="container hero__content">
+      <div class="hero__badge">
+        <span class="badge__dot"></span>
+        Now open for 2026 cohort enrollment
+      </div>
+      <h1 class="hero__headline">
+        The MBA Built for<br />
+        <span class="gradient-text">the Next Generation</span><br />
+        of Leaders
+      </h1>
+      <p class="hero__sub">
+        A rigorous, peer-reviewed MBA curriculum developed by faculty from the world's top business schools — completely open, free, and self-paced. No gatekeeping. No debt.
+      </p>
+      <div class="hero__cta">
+        <a href="#enroll" class="btn btn--primary btn--lg">Start Learning Free</a>
+        <a href="#curriculum" class="btn btn--outline btn--lg">Explore Curriculum →</a>
+      </div>
+      <div class="hero__stats">
+        <div class="hero__stat">
+          <strong>42,000+</strong>
+          <span>Active Students</span>
+        </div>
+        <div class="hero__divider"></div>
+        <div class="hero__stat">
+          <strong>180+</strong>
+          <span>Countries</span>
+        </div>
+        <div class="hero__divider"></div>
+        <div class="hero__stat">
+          <strong>94%</strong>
+          <span>Completion Rate</span>
+        </div>
+        <div class="hero__divider"></div>
+        <div class="hero__stat">
+          <strong>$0</strong>
+          <span>Tuition Cost</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero__scroll">
+      <div class="scroll-indicator">
+        <div class="scroll-indicator__dot"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Logos -->
+  <section class="logos">
+    <div class="container">
+      <p class="logos__label">Curriculum contributors from</p>
+      <div class="logos__row">
+        <span class="logo-pill">Harvard Business School</span>
+        <span class="logo-pill">Wharton</span>
+        <span class="logo-pill">Stanford GSB</span>
+        <span class="logo-pill">MIT Sloan</span>
+        <span class="logo-pill">Kellogg</span>
+        <span class="logo-pill">London Business School</span>
+        <span class="logo-pill">INSEAD</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Value Props -->
+  <section class="values" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Why OpenMBA</span>
+        <h2>Business education the way<br />it was always meant to be</h2>
+        <p>We believe exceptional business education shouldn't be locked behind a $200,000 price tag or geographic privilege.</p>
+      </div>
+      <div class="values__grid">
+        <div class="value-card value-card--accent">
+          <div class="value-card__icon">🌍</div>
+          <h3>Radically Accessible</h3>
+          <p>100% free. Self-paced. Available in 12 languages. Learn from anywhere, on any device, at your own speed.</p>
+        </div>
+        <div class="value-card">
+          <div class="value-card__icon">🎓</div>
+          <h3>Academically Rigorous</h3>
+          <p>Every module is peer-reviewed and co-authored with faculty from world-ranked institutions. No shortcuts on substance.</p>
+        </div>
+        <div class="value-card">
+          <div class="value-card__icon">⚡</div>
+          <h3>Practically Focused</h3>
+          <p>Case studies drawn from real companies. Projects that build a portfolio. Skills you can use starting Monday morning.</p>
+        </div>
+        <div class="value-card">
+          <div class="value-card__icon">🤝</div>
+          <h3>Community-Driven</h3>
+          <p>Learn alongside a global cohort of ambitious peers. Study groups, mentorship networks, and a lifelong alumni community.</p>
+        </div>
+        <div class="value-card">
+          <div class="value-card__icon">🔓</div>
+          <h3>Open Source</h3>
+          <p>Every lecture, case study, and assessment is open source. Professors, educators, and learners can contribute and improve.</p>
+        </div>
+        <div class="value-card">
+          <div class="value-card__icon">🏆</div>
+          <h3>Credentialed</h3>
+          <p>Earn a verifiable OpenMBA credential recognized by 500+ partner employers globally. Blockchain-verified and portable.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Curriculum -->
+  <section class="curriculum" id="curriculum">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Curriculum</span>
+        <h2>A complete MBA.<br />Not a watered-down version.</h2>
+        <p>Six core pillars covering every domain an effective business leader needs to master.</p>
+      </div>
+      <div class="curriculum__tabs">
+        <button class="tab-btn tab-btn--active" data-tab="strategy">Strategy</button>
+        <button class="tab-btn" data-tab="finance">Finance</button>
+        <button class="tab-btn" data-tab="leadership">Leadership</button>
+        <button class="tab-btn" data-tab="marketing">Marketing</button>
+        <button class="tab-btn" data-tab="operations">Operations</button>
+        <button class="tab-btn" data-tab="data">Data & Analytics</button>
+      </div>
+      <div class="curriculum__panels">
+        <div class="curriculum__panel curriculum__panel--active" id="tab-strategy">
+          <div class="panel__meta">
+            <span class="panel__tag">Core</span>
+            <span>12 modules · ~48 hours</span>
+          </div>
+          <h3>Corporate & Competitive Strategy</h3>
+          <p>Master the frameworks used by the world's most successful organizations to identify opportunities, allocate resources, and build durable competitive advantage.</p>
+          <ul class="panel__modules">
+            <li><span class="check">✓</span> Industry Analysis & Porter's Five Forces</li>
+            <li><span class="check">✓</span> Business Model Innovation</li>
+            <li><span class="check">✓</span> Blue Ocean Strategy</li>
+            <li><span class="check">✓</span> Corporate Portfolio Management</li>
+            <li><span class="check">✓</span> Disruptive Innovation & Scenario Planning</li>
+            <li><span class="check">✓</span> Global Strategy & Emerging Markets</li>
+          </ul>
+          <a href="#enroll" class="btn btn--primary">Start This Module</a>
+        </div>
+        <div class="curriculum__panel" id="tab-finance">
+          <div class="panel__meta">
+            <span class="panel__tag">Core</span>
+            <span>14 modules · ~56 hours</span>
+          </div>
+          <h3>Financial Management & Valuation</h3>
+          <p>From financial statements to complex valuation models — build the quantitative fluency to make sound financial decisions and communicate with investors.</p>
+          <ul class="panel__modules">
+            <li><span class="check">✓</span> Financial Statement Analysis</li>
+            <li><span class="check">✓</span> Corporate Valuation (DCF, Comps)</li>
+            <li><span class="check">✓</span> Capital Structure & WACC</li>
+            <li><span class="check">✓</span> M&A & Deal Structuring</li>
+            <li><span class="check">✓</span> Risk Management & Derivatives</li>
+            <li><span class="check">✓</span> Venture & Private Equity Finance</li>
+          </ul>
+          <a href="#enroll" class="btn btn--primary">Start This Module</a>
+        </div>
+        <div class="curriculum__panel" id="tab-leadership">
+          <div class="panel__meta">
+            <span class="panel__tag">Core</span>
+            <span>10 modules · ~40 hours</span>
+          </div>
+          <h3>Leadership & Organizational Behavior</h3>
+          <p>Develop the self-awareness, interpersonal skills, and leadership frameworks to build high-performing teams and navigate organizational complexity.</p>
+          <ul class="panel__modules">
+            <li><span class="check">✓</span> Authentic Leadership Development</li>
+            <li><span class="check">✓</span> Negotiation & Influence</li>
+            <li><span class="check">✓</span> Managing High-Performance Teams</li>
+            <li><span class="check">✓</span> Change Management</li>
+            <li><span class="check">✓</span> Organizational Culture & Design</li>
+            <li><span class="check">✓</span> Executive Communication</li>
+          </ul>
+          <a href="#enroll" class="btn btn--primary">Start This Module</a>
+        </div>
+        <div class="curriculum__panel" id="tab-marketing">
+          <div class="panel__meta">
+            <span class="panel__tag">Core</span>
+            <span>11 modules · ~44 hours</span>
+          </div>
+          <h3>Marketing Strategy & Growth</h3>
+          <p>Build brand equity, decode consumer psychology, and engineer growth engines across digital and traditional channels.</p>
+          <ul class="panel__modules">
+            <li><span class="check">✓</span> Consumer Behavior & Psychology</li>
+            <li><span class="check">✓</span> Brand Strategy & Positioning</li>
+            <li><span class="check">✓</span> Digital Marketing & Growth Hacking</li>
+            <li><span class="check">✓</span> Pricing Strategy</li>
+            <li><span class="check">✓</span> B2B Sales & Go-to-Market</li>
+            <li><span class="check">✓</span> Marketing Analytics & Attribution</li>
+          </ul>
+          <a href="#enroll" class="btn btn--primary">Start This Module</a>
+        </div>
+        <div class="curriculum__panel" id="tab-operations">
+          <div class="panel__meta">
+            <span class="panel__tag">Core</span>
+            <span>9 modules · ~36 hours</span>
+          </div>
+          <h3>Operations & Supply Chain</h3>
+          <p>Design efficient processes, manage global supply chains, and deliver operational excellence at scale.</p>
+          <ul class="panel__modules">
+            <li><span class="check">✓</span> Process Design & Lean Thinking</li>
+            <li><span class="check">✓</span> Global Supply Chain Management</li>
+            <li><span class="check">✓</span> Quality Management (Six Sigma)</li>
+            <li><span class="check">✓</span> Project Management & Agile</li>
+            <li><span class="check">✓</span> Logistics & Procurement</li>
+            <li><span class="check">✓</span> Operations Strategy</li>
+          </ul>
+          <a href="#enroll" class="btn btn--primary">Start This Module</a>
+        </div>
+        <div class="curriculum__panel" id="tab-data">
+          <div class="panel__meta">
+            <span class="panel__tag">Core</span>
+            <span>13 modules · ~52 hours</span>
+          </div>
+          <h3>Data, Analytics & AI for Leaders</h3>
+          <p>Harness data to drive decisions — from statistics fundamentals to AI strategy — without needing to write a single line of code.</p>
+          <ul class="panel__modules">
+            <li><span class="check">✓</span> Business Statistics & Probability</li>
+            <li><span class="check">✓</span> Data Visualization & Storytelling</li>
+            <li><span class="check">✓</span> Machine Learning for Managers</li>
+            <li><span class="check">✓</span> AI Strategy & Transformation</li>
+            <li><span class="check">✓</span> Experiment Design & A/B Testing</li>
+            <li><span class="check">✓</span> People Analytics</li>
+          </ul>
+          <a href="#enroll" class="btn btn--primary">Start This Module</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section class="how" id="how-it-works">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">How It Works</span>
+        <h2>From enrollment to credential<br />in four clear steps</h2>
+      </div>
+      <div class="how__steps">
+        <div class="step">
+          <div class="step__number">01</div>
+          <div class="step__body">
+            <h3>Create your free account</h3>
+            <p>Sign up in under 60 seconds. No credit card. No application essay. No GMAT required. Just your ambition.</p>
+          </div>
+        </div>
+        <div class="step__connector"></div>
+        <div class="step">
+          <div class="step__number">02</div>
+          <div class="step__body">
+            <h3>Complete your core coursework</h3>
+            <p>Work through the six core pillars at your own pace. Watch lectures, read case studies, complete assessments. Average learner finishes in 12–18 months part-time.</p>
+          </div>
+        </div>
+        <div class="step__connector"></div>
+        <div class="step">
+          <div class="step__number">03</div>
+          <div class="step__body">
+            <h3>Build your capstone project</h3>
+            <p>Apply everything to a real business challenge — your company, a startup idea, or a case we provide. Peer-reviewed by classmates and faculty mentors.</p>
+          </div>
+        </div>
+        <div class="step__connector"></div>
+        <div class="step">
+          <div class="step__number">04</div>
+          <div class="step__body">
+            <h3>Earn your credential</h3>
+            <p>Receive a verifiable, blockchain-anchored OpenMBA credential to share on LinkedIn, resumes, and with employers around the world.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Outcomes -->
+  <section class="outcomes" id="outcomes">
+    <div class="container">
+      <div class="outcomes__left">
+        <span class="section-tag">Outcomes</span>
+        <h2>Real results from<br />real learners</h2>
+        <p>Our graduates go on to lead teams, launch companies, and accelerate their careers — without the debt burden of a traditional MBA.</p>
+        <div class="outcomes__numbers">
+          <div class="outcome-stat">
+            <strong>+$34K</strong>
+            <span>Average salary increase within 2 years</span>
+          </div>
+          <div class="outcome-stat">
+            <strong>78%</strong>
+            <span>Promoted within 18 months of completion</span>
+          </div>
+          <div class="outcome-stat">
+            <strong>2,400+</strong>
+            <span>Companies founded by OpenMBA alumni</span>
+          </div>
+        </div>
+      </div>
+      <div class="outcomes__right">
+        <div class="testimonial-card testimonial-card--featured">
+          <div class="testimonial__stars">★★★★★</div>
+          <blockquote>"OpenMBA gave me the strategic framework to pitch our Series A. We closed $4.2M six months after completing the Finance and Strategy modules. The quality rivals anything I've seen from top schools."</blockquote>
+          <div class="testimonial__author">
+            <div class="testimonial__avatar">AR</div>
+            <div>
+              <strong>Amara Reyes</strong>
+              <span>Founder & CEO, Verdant Systems · Lagos, Nigeria</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial__stars">★★★★★</div>
+          <blockquote>"I went from a mid-level analyst to VP of Strategy in 14 months. OpenMBA's approach to case studies and peer learning was the differentiator."</blockquote>
+          <div class="testimonial__author">
+            <div class="testimonial__avatar">JK</div>
+            <div>
+              <strong>James Kim</strong>
+              <span>VP Strategy, Meridian Health · Seoul, South Korea</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial__stars">★★★★★</div>
+          <blockquote>"As a first-generation college graduate in rural Brazil, a traditional MBA was a dream. OpenMBA made it reality. The community alone was worth everything."</blockquote>
+          <div class="testimonial__author">
+            <div class="testimonial__avatar">LO</div>
+            <div>
+              <strong>Luciana Oliveira</strong>
+              <span>Operations Director, BioFarm Brasil · São Paulo, Brazil</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Compare -->
+  <section class="compare">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">The Alternative</span>
+        <h2>Why choose OpenMBA?</h2>
+      </div>
+      <div class="compare__table-wrap">
+        <table class="compare__table">
+          <thead>
+            <tr>
+              <th></th>
+              <th class="col--highlight">OpenMBA</th>
+              <th>Top-10 MBA</th>
+              <th>Online MBA</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Tuition cost</td>
+              <td class="col--highlight"><strong>$0</strong></td>
+              <td>$150,000–$230,000</td>
+              <td>$40,000–$100,000</td>
+            </tr>
+            <tr>
+              <td>Time to complete</td>
+              <td class="col--highlight"><strong>Self-paced</strong></td>
+              <td>2 years full-time</td>
+              <td>18–36 months</td>
+            </tr>
+            <tr>
+              <td>Application required</td>
+              <td class="col--highlight"><strong>No</strong></td>
+              <td>Yes — highly selective</td>
+              <td>Yes</td>
+            </tr>
+            <tr>
+              <td>Global accessibility</td>
+              <td class="col--highlight"><strong>180+ countries</strong></td>
+              <td>Relocate required</td>
+              <td>Limited</td>
+            </tr>
+            <tr>
+              <td>Open source curriculum</td>
+              <td class="col--highlight"><strong>Yes</strong></td>
+              <td>No</td>
+              <td>No</td>
+            </tr>
+            <tr>
+              <td>Verifiable credential</td>
+              <td class="col--highlight"><strong>Yes</strong></td>
+              <td>Yes</td>
+              <td>Yes</td>
+            </tr>
+            <tr>
+              <td>Alumni network</td>
+              <td class="col--highlight"><strong>42,000+ globally</strong></td>
+              <td>Smaller, exclusive</td>
+              <td>Limited</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- Community -->
+  <section class="community" id="community">
+    <div class="container">
+      <div class="community__content">
+        <span class="section-tag">Community</span>
+        <h2>You don't learn alone.<br />You learn together.</h2>
+        <p>Every OpenMBA student joins a global network of ambitious professionals — organized into regional chapters, industry cohorts, and interest groups.</p>
+        <ul class="community__features">
+          <li>
+            <span class="community__icon">💬</span>
+            <div>
+              <strong>Peer Study Groups</strong>
+              <p>Matched cohorts of 6–10 learners at similar stages, meeting weekly via video.</p>
+            </div>
+          </li>
+          <li>
+            <span class="community__icon">🧭</span>
+            <div>
+              <strong>Mentor Network</strong>
+              <p>Access to 800+ volunteer mentors — C-suite executives, founders, and investors.</p>
+            </div>
+          </li>
+          <li>
+            <span class="community__icon">🌐</span>
+            <div>
+              <strong>Alumni Chapters</strong>
+              <p>Active chapters in 94 cities across six continents hosting events and meetups.</p>
+            </div>
+          </li>
+          <li>
+            <span class="community__icon">💼</span>
+            <div>
+              <strong>Career Network</strong>
+              <p>Exclusive job board, referral network, and recruiting events with 500+ partner employers.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+      <div class="community__visual">
+        <div class="globe-card">
+          <div class="globe-card__map">
+            <div class="map-dot" style="top:28%;left:22%"><div class="map-pulse"></div></div>
+            <div class="map-dot" style="top:34%;left:48%"><div class="map-pulse"></div></div>
+            <div class="map-dot" style="top:42%;left:57%"><div class="map-pulse"></div></div>
+            <div class="map-dot" style="top:55%;left:32%"><div class="map-pulse"></div></div>
+            <div class="map-dot" style="top:30%;left:73%"><div class="map-pulse"></div></div>
+            <div class="map-dot" style="top:50%;left:78%"><div class="map-pulse"></div></div>
+            <div class="map-dot" style="top:60%;left:52%"><div class="map-pulse"></div></div>
+            <div class="map-dot" style="top:25%;left:38%"><div class="map-pulse"></div></div>
+            <svg viewBox="0 0 800 400" class="map-svg" aria-hidden="true">
+              <!-- Simplified world map paths -->
+              <ellipse cx="400" cy="200" rx="390" ry="190" fill="none" stroke="rgba(99,102,241,0.2)" stroke-width="1"/>
+              <ellipse cx="400" cy="200" rx="280" ry="140" fill="none" stroke="rgba(99,102,241,0.1)" stroke-width="1"/>
+              <ellipse cx="400" cy="200" rx="160" ry="80" fill="none" stroke="rgba(99,102,241,0.1)" stroke-width="1"/>
+              <line x1="10" y1="200" x2="790" y2="200" stroke="rgba(99,102,241,0.1)" stroke-width="1"/>
+              <line x1="400" y1="10" x2="400" y2="390" stroke="rgba(99,102,241,0.1)" stroke-width="1"/>
+            </svg>
+          </div>
+          <div class="globe-card__stats">
+            <div class="globe-stat">
+              <strong>42K+</strong><span>Learners</span>
+            </div>
+            <div class="globe-stat">
+              <strong>180</strong><span>Countries</span>
+            </div>
+            <div class="globe-stat">
+              <strong>94</strong><span>City Chapters</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Enroll CTA -->
+  <section class="enroll" id="enroll">
+    <div class="enroll__bg">
+      <div class="enroll__orb enroll__orb--1"></div>
+      <div class="enroll__orb enroll__orb--2"></div>
+    </div>
+    <div class="container enroll__content">
+      <h2>Start your MBA journey today.<br />It costs nothing but your time.</h2>
+      <p>Join 42,000 learners from 180 countries building the business knowledge to lead, grow, and create impact.</p>
+      <form class="enroll__form" id="enroll-form">
+        <input type="email" placeholder="Enter your email address" class="enroll__input" required />
+        <button type="submit" class="btn btn--primary btn--lg">Get Free Access</button>
+      </form>
+      <p class="enroll__fine">No credit card required · Instant access · Cancel anytime</p>
+      <div class="enroll__social-proof">
+        <div class="sp__avatars">
+          <div class="sp__av" style="background:#6366f1">A</div>
+          <div class="sp__av" style="background:#8b5cf6">J</div>
+          <div class="sp__av" style="background:#06b6d4">L</div>
+          <div class="sp__av" style="background:#10b981">M</div>
+          <div class="sp__av" style="background:#f59e0b">R</div>
+        </div>
+        <span>Joined by <strong>320 learners</strong> this week</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a href="#" class="nav__logo">
+            <span class="nav__logo-icon">◈</span>
+            OpenMBA
+          </a>
+          <p>World-class business education, open to everyone. Free, forever.</p>
+          <div class="footer__social">
+            <a href="#" aria-label="Twitter/X">𝕏</a>
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="#" aria-label="GitHub">⌥</a>
+            <a href="#" aria-label="Discord">◉</a>
+          </div>
+        </div>
+        <div class="footer__cols">
+          <div class="footer__col">
+            <h4>Curriculum</h4>
+            <ul>
+              <li><a href="#">Strategy</a></li>
+              <li><a href="#">Finance</a></li>
+              <li><a href="#">Leadership</a></li>
+              <li><a href="#">Marketing</a></li>
+              <li><a href="#">Operations</a></li>
+              <li><a href="#">Data & Analytics</a></li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <h4>Community</h4>
+            <ul>
+              <li><a href="#">Study Groups</a></li>
+              <li><a href="#">Mentor Network</a></li>
+              <li><a href="#">Alumni Chapters</a></li>
+              <li><a href="#">Career Board</a></li>
+              <li><a href="#">Events</a></li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <h4>About</h4>
+            <ul>
+              <li><a href="#">Our Mission</a></li>
+              <li><a href="#">Faculty</a></li>
+              <li><a href="#">Research</a></li>
+              <li><a href="#">Blog</a></li>
+              <li><a href="#">Press</a></li>
+              <li><a href="#">GitHub</a></li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <h4>Legal</h4>
+            <ul>
+              <li><a href="#">Privacy Policy</a></li>
+              <li><a href="#">Terms of Service</a></li>
+              <li><a href="#">Cookie Policy</a></li>
+              <li><a href="#">Accessibility</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2026 OpenMBA. Open source under <a href="#">MIT License</a>.</p>
+        <p>Built with ❤️ by a global community of educators.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
